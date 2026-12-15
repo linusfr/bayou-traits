@@ -1,7 +1,7 @@
 {
 	"meta": {
-		"patch": "2.9.1",
-		"scraped_at": "2026-11-30T23:05:56.925074+00:00",
+		"patch": "2.10",
+		"scraped_at": "2026-12-15T07:17:57.667732+00:00",
 		"trait_count": 87,
 		"weapon_count": 152,
 		"tool_count": 43,
@@ -326,7 +326,7 @@
 			"cost": 0,
 			"rank": 0,
 			"category": "defensive",
-			"trait_type": "event",
+			"trait_type": "scarce",
 			"is_burn": false,
 			"is_solo": false,
 			"image_url": "",
@@ -511,7 +511,7 @@
 		{
 			"id": "catalyst",
 			"name": "Catalyst",
-			"description": "Unlock Conditional Trait Effects on the Beastface , Kiteskin , Vigilant , Pain Sense , Frontiersman , Lightfoot and Vulture Traits. Conditional Effects activate when their base Trait is equipped.",
+			"description": "Unlock Conditional Trait Effects on the Beastface , Kiteskin , Vigilant , Pain Sense , Frontiersman , Lightfoot , Vulture and Shadow Leap Traits. Conditional Effects activate when their base Trait is equipped.",
 			"cost": 0,
 			"rank": 0,
 			"category": "supportive",
@@ -547,7 +547,7 @@
 			"cost": 0,
 			"rank": 0,
 			"category": "supportive",
-			"trait_type": "event",
+			"trait_type": "scarce",
 			"is_burn": false,
 			"is_solo": false,
 			"image_url": "",
@@ -2276,7 +2276,7 @@
 		{
 			"id": "shadow_leap",
 			"name": "Shadow Leap",
-			"description": "Using Dark Sight , channel a Monster within range to jump to its location and kill it instantly. Excludes Targets . (50m)",
+			"description": "Catalyst",
 			"cost": 0,
 			"rank": 0,
 			"category": "movement",
